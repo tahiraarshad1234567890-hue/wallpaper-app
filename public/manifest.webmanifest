@@ -1,0 +1,14 @@
+{
+  "name": "MIMI POP — Cute Wallpapers for Girls",
+  "short_name": "MIMI POP",
+  "description": "120+ cute pink wallpapers: Hello Kitty, cartoon Barbie, lip gloss, cute animals & more!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff5f8",
+  "theme_color": "#ec4899",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
